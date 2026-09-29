@@ -1,0 +1,17 @@
+E aplicação de web de graça dentro de uma rede onde não tem um servidor Central aqui você é o dono do seu próprio site para você recuperar seu site Você tem uma chave privada ela serve para você recuperar o seu site não é recomendado compartilhar essa chave privada
+O seu site é encontrado na rede o bazar e endereço hash também o protocolo ele permite executar:html JS css
+Você pode montar seu site usando esses essas linguagens você pode colocar outras linguagens com web a slimber e outras linguagens aonde você pode rodar no navegador Ricardo permite rodar aplicações como Nostr e outros modelos de servidor central de blacked
+
+Você tem um gerenciador de arquivos para você gerenciar o seu site com do jeito que você quiser esse gerenciador de arquivos permite vocês não só site e também enviar arquivos editar arquivo mover arquivo e criar pastas e muito mais dentro do site
+Para você tirar um servidor para rede você precisa da linguagem PHP em um servidor web canto se já tá pronto já o sua aplicação seu servidor que vai ajudar para minha rede
+Nessa rede o site é seu e ninguém pode derrubar o censurar o seu site a rede foi feita para não ser censurado e fácil de recopiar arquivos e faço não ser censurado à rede e a rede foi feita muitas vezes como imaginei eu passei um noite e dias imaginando como seria essa rede sem um servidor Central então esses servidores PHP eles armazenam seu site inteiro você pode colocar vários deles dentro de uma lista o projeto oferece gera servidor ele já prontos para você usar Mas você pode criar seu próprio Servidor ou os cuidados servidores ou usar servidores de terceiros
+Tanto cliente e tanto o servidor é de código aberto então todo mundo pode ver o código fonte e ler e ricamente vê a segurança e também e muito mais
+O formato da rede funciona desse jeito
+A rede ela funciona os clientes uma conexão para um servidor é o outro cliente que vai ter um servidor se os dois tiver no mesmo servidor todos eles vão poder falar um com os outros
+A verdade é que qualquer frete na Internet é fácil de derrubar mas nesse projeto não o site pode ter milhões de cabeças três cabeças quatro cabeças Calma ainda se corta uma cabeça nasce outra
+Eu acredito que esse protocolo vai pedir uma web mais livre e mais aberta para todos também porque foi feito funcionar sem o criador de fato sou eu funcionasse meu então o projeto pode funcionar mesmo que eu sou morto ou preso mesmo assim o projeto pode funcionar por outras pessoas
+Não confunde a chave privada com a chave do endereço do seu site e nunca Coloca o endereço da chave privada do seu site não colocar a chave privada em lugares públicos na internet Guarda essa chave em segurança para você conseguir recuperar o seu site Se alguém conseguir sua chave vai poder Roubar o seu site recomendo você notar essa chave privada no papel o guarda um lugar bem escondido
+
+E claramente a rede está piorando muito bom eternamente no futuro a gente vai colocar funções novas e muito coisas novas para o protocolo e também um pouco a cor não pode ser usado outra base para outros projetos de outras pessoas e também você antes eu não quero o sistema web você pode simplesmente pegar esse código e converter para sua linguagem preferida
+
+ 
